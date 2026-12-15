@@ -9,7 +9,7 @@ public class Average
         int b = sc.nextInt();
         int c = sc.nextInt();
 
-        int average = a+b+c / 3;
+        double average = (a+b+c) / 3;
         System.out.print("Average :"+ average);
     }
     

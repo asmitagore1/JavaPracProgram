@@ -7,7 +7,7 @@ public class Table_Number
         System.out.println("Enter a Number:");
         int num = scan.nextInt();
 
-        for(int i = 0; i <= 10 ; i++)
+        for(int i = 1; i <= 10 ; i++)
         {
             System.out.println(num + " * " + i +" = "+ (num * i));
         }

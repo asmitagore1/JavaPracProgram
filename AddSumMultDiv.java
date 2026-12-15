@@ -13,13 +13,15 @@ public class AddSumMultDiv
         System.out.println("Addition :" +addition);
         
         int substraction = first - second;
-        System.out.println("Substraction :"+substraction);
+        System.out.println("Substraction:"+substraction);
         
         int mult = first * second;
         System.out.println("Multiplication :"+mult);
         
+        if(second != 0){
         int div = first / second;
         System.out.println("Division :"+div);
+        }
         
     }
     
